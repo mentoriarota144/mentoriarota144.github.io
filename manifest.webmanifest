@@ -1,0 +1,15 @@
+{
+  "name": "Loja Rota 144",
+  "short_name": "Rota 144",
+  "description": "Simulados, resumos e revisões de véspera para concursos policiais e de guarda municipal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#0b1a33",
+  "theme_color": "#0b1a33",
+  "icons": [
+    {"src": "img/favicon-192.png?v=2", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/favicon-512.png?v=2", "sizes": "512x512", "type": "image/png"},
+    {"src": "img/favicon-maskable-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
