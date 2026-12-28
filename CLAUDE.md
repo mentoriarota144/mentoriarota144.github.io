@@ -8,3 +8,4 @@
 - Links da Hotmart saem com `?sck=site_<concurso>` para a venda aparecer com a origem no relatório.
 - O campo `g` do concurso precisa ser um dos nomes da lista `ORD`, senão ele some da lista por cargo.
 - Data mudou: atualize também `gratis/calendario-de-provas-2027.pdf`.
+- `google1fbfe37a0c1acc75.html` verifica o site no Google Search Console: não apagar.
