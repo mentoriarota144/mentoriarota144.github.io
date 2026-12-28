@@ -1,0 +1,47 @@
+{
+ "conferido": "27/12/2026",
+ "paginas": {
+  "gcmcg": {"slug":"gcm-campina-grande-pb","h1":"GCM Campina Grande/PB 2027","titulo":"Simulado GCM Campina Grande PB 2027 (IDECAN)","cargo":"Guarda Civil Municipal","sal":"R$ 3.071,68","insc":"até 20/01/2027","fim":"2027-01-20","turma":1},
+  "sttp": {"slug":"sttp-campina-grande-agente-de-transito","h1":"Agente de Trânsito STTP Campina Grande 2027","titulo":"Simulado STTP Campina Grande: Agente de Trânsito 2027","cargo":"Agente de Trânsito","sal":"R$ 3.170,83","insc":"até 20/01/2027","fim":"2027-01-20","turma":1},
+  "amtbv": {"slug":"amt-boa-viagem-ce","h1":"Agente de Trânsito de Boa Viagem/CE 2027","titulo":"Simulado AMT Boa Viagem CE 2027 (CETREDE)","cargo":"Agente Municipal de Trânsito","sal":"R$ 1.967,00 (base) + gratificações","insc":"encerradas"},
+  "pmpesd": {"slug":"pmpe-soldado","h1":"PMPE Soldado 2027","titulo":"Simulado PMPE Soldado 2027 (Instituto AOCP)","cargo":"Soldado da Polícia Militar de Pernambuco","sal":"R$ 5.617,92","insc":"encerradas","turma":1},
+  "pmpecfo": {"slug":"pmpe-oficial-cfo","h1":"CFO PMPE 2027: Oficial","titulo":"Simulado CFO PMPE 2027: Oficial (Instituto AOCP)","cargo":"Oficial da Polícia Militar de Pernambuco","sal":"R$ 12.937,33","insc":"encerradas","turma":1},
+  "cbmpe": {"slug":"cbmpe-soldado","h1":"CBMPE Soldado 2027","titulo":"Simulado CBMPE Soldado 2027: Bombeiro PE (AOCP)","cargo":"Soldado do Corpo de Bombeiros Militar de Pernambuco","sal":"R$ 5.617,92","insc":"encerradas","turma":1},
+  "cfocbmpe": {"slug":"cbmpe-oficial-cfo","h1":"CFO CBMPE 2027: 2º Tenente","titulo":"Simulado CFO CBMPE 2027: Oficial Bombeiro (AOCP)","cargo":"2º Tenente do Corpo de Bombeiros Militar de Pernambuco","sal":"R$ 12.937,33","insc":"encerradas","turma":1},
+  "pppe": {"slug":"policia-penal-pe","h1":"Polícia Penal de Pernambuco 2027","titulo":"Simulado Polícia Penal PE 2027 (Cebraspe)","cargo":"Policial Penal de Pernambuco","sal":"R$ 5.667,92","insc":"até 04/01/2027","fim":"2027-01-04","turma":1},
+  "pcpe": {"slug":"pcpe-agente","h1":"PCPE Agente de Polícia 2027","titulo":"Simulado PCPE Agente 2027 (Cebraspe)","cargo":"Agente da Polícia Civil de Pernambuco","sal":"R$ 5.667,92","insc":"encerradas","turma":1},
+  "alfa": {"slug":"pcpe-e-policia-penal-pe","h1":"PCPE + Polícia Penal PE: um estudo, duas provas","titulo":"Simulado PCPE e Polícia Penal PE: estudo conciliado","cargo":"Agente da PCPE e Policial Penal PE","sal":"R$ 5.667,92","insc":"Polícia Penal PE até 04/01/2027; PCPE encerradas","turma":1},
+  "nd27": {"slug":"carreiras-policiais-2027","h1":"Carreiras policiais 2027: estudo antes do edital","titulo":"Carreiras policiais 2027: simulado e resumão pré-edital","cargo":"Polícia Civil, Militar, Penal e Guarda Municipal","turma":1},
+  "gmitaitinga": {"slug":"guarda-municipal-itaitinga-ce","h1":"Guarda Municipal de Itaitinga/CE 2027","titulo":"Simulado Guarda Municipal Itaitinga CE 2027 (IDIB)","cargo":"Guarda Municipal","sal":"R$ 2.275,30 (base)","insc":"até 25/01/2027","fim":"2027-01-25","turma":1},
+  "amtitaitinga": {"slug":"amt-itaitinga-ce","h1":"Agente de Trânsito de Itaitinga/CE 2027","titulo":"Simulado AMT Itaitinga CE 2027: Agente de Trânsito (IDIB)","cargo":"Agente Municipal de Trânsito","sal":"R$ 3.928,30","insc":"até 25/01/2027","fim":"2027-01-25","turma":1},
+  "gcmpar": {"slug":"gcm-parnaiba-pi","h1":"GCM Parnaíba/PI 2027","titulo":"Simulado GCM Parnaíba PI 2027 (IGEDUC)","cargo":"Guarda Civil Municipal","sal":"R$ 5.184,00","insc":"até 01/03/2027","fim":"2027-03-01","turma":1,"extra":["Rota de leitura da lei seca","gratis/rota-de-leitura-gcm-parnaiba.pdf"]},
+  "pcto": {"slug":"pcto-oficial-investigador","h1":"PCTO Oficial Investigador 2027","titulo":"Simulado PCTO Oficial Investigador 2027 (Cebraspe)","cargo":"Oficial Investigador da Polícia Civil do Tocantins","sal":"R$ 7.917,97","insc":"de 11/01 a 01/02/2027","fim":"2027-02-01","turma":1}
+ },
+ "calendario": [
+  ["2027-01-10","PMMG: Oficial (CFO 2027)","CRS/PMMG","90","R$ 7.912,17 (cadete) a R$ 12.170,61","encerradas",null],
+  ["2027-01-17","PM AL: Soldado e Oficial","Cebraspe","1.060 (530 + 530 CR)","Soldado R$ 6.067,51 · Oficial R$ 11.563,77","encerradas",null],
+  ["2027-01-17","Agente de Trânsito de Boa Viagem/CE","CETREDE","10 + 20 CR","R$ 1.967,00 (base) + gratificações","encerradas","amtbv"],
+  ["2027-02-21","PMPE: Soldado","AOCP","1.250","R$ 5.617,92","encerradas","pmpesd"],
+  ["2027-02-21","PMPE: Oficial (CFO)","AOCP","70","R$ 12.937,33","encerradas","pmpecfo"],
+  ["2027-02-28","GCM Campina Grande/PB","IDECAN","30","R$ 3.071,68","até 20/01/2027","gcmcg"],
+  ["2027-02-28","Agente de Trânsito STTP Campina Grande/PB","IDECAN","40","R$ 3.170,83 + periculosidade","até 20/01/2027","sttp"],
+  ["2027-02-28","CBMPE: Soldado","AOCP","510","R$ 5.617,92","encerradas","cbmpe"],
+  ["2027-02-28","CBMPE: Oficial (CFO)","AOCP","60","R$ 12.937,33","encerradas","cfocbmpe"],
+  ["2027-03-07","PCPE: Agente de Polícia","Cebraspe","1.200","R$ 5.667,92","encerradas","pcpe"],
+  ["2027-03-20","Guarda Municipal de Itaitinga/CE","IDIB","25 + 50 CR","R$ 2.275,30 (base)","até 25/01/2027","gmitaitinga"],
+  ["2027-03-20","Agente de Trânsito de Itaitinga/CE","IDIB","10 + 20 CR","R$ 3.928,30","até 25/01/2027","amtitaitinga"],
+  ["2027-03-21","Polícia Penal de Pernambuco","Cebraspe","700","R$ 5.667,92","até 04/01/2027","pppe"],
+  ["2027-04-11","GCM Parnaíba/PI","IGEDUC","25 + 75 CR","R$ 5.184,00","até 01/03/2027","gcmpar"],
+  ["2027-04-25","PCTO: Oficial Investigador","Cebraspe","323","R$ 7.917,97","11/01 a 01/02/2027","pcto"]
+ ],
+ "previstos": [
+  ["GMF: Guarda Municipal de Fortaleza","Comissão formada. O prefeito citou 2027 e depois \"até o fim da gestão\".","Último edital: 1.000 vagas, R$ 3.152,78"],
+  ["PRF: Policial Rodoviário Federal","A MP 1.405/2026 criou 1.000 cargos. O concurso ainda depende de autorização.","Inicial de R$ 12.253,84"],
+  ["PF: carreiras policiais","A MP 1.405/2026 criou 600 cargos. O concurso ainda depende de autorização.","Nível superior"],
+  ["Polícia Penal Federal","A MP 1.405/2026 criou 400 cargos de Policial Penal Federal. Sem edital publicado.","Nível superior"],
+  ["PMMG: Soldado","O governo prometeu edital até o início de 2027.","Cerca de 2.500 vagas anunciadas"],
+  ["PM PB: CFO 2027","Comissões organizadoras formadas em 26/11/2026.","Vagas e banca a definir"],
+  ["Polícia Penal do Ceará","Novo concurso confirmado para depois da homologação do atual.","A definir"],
+  ["CFO PMCE: Oficial","Sem edital publicado.","A Rota 144 já tem turma preparatória"]
+ ]
+}
