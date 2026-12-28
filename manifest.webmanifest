@@ -1,7 +1,7 @@
 {
   "name": "Loja Rota 144",
   "short_name": "Rota 144",
-  "description": "Simulados, resumos e revisões de véspera para concursos policiais e de guarda municipal.",
+  "description": "Simulados, resumos e revisões de véspera para concursos policiais.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
