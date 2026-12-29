@@ -34,6 +34,7 @@ def por_un(x):
     if re.search(r"resum|material|\+ res", x["t"] + x["k"], re.I): return ""
     m = re.search(r"(\d+)\s+simulados", x["t"], re.I)
     return f"Sai a R$ {din(num(x['p'])/int(m[1]))} por simulado" if m else ""
+parc = lambda p: f'<small class="parc">ou 12x de R$ {din(num(p)*.10341)} no cartão, com acréscimo</small>' if num(p) >= 39 else ""  # mesmo fator dos checkouts
 combo = lambda x: bool(re.match(r"(Recomendado|Combo)", x["k"], re.I))
 PROVA = {
  "IDECAN": "O João já passou por essa banca: foi aprovado na GCM Macaíba/RN, prova da IDECAN.",
@@ -101,12 +102,13 @@ for c in C:
     if i == "alfa": fatos.append(("Vagas", "1.200 (PCPE) + 700 (Polícia Penal PE)"))
     if p.get("sal"): fatos.append(("Salário inicial", e(p["sal"])))
     if p.get("insc"): fatos.append(("Inscrições", f'<span{" data-fim=" + chr(34) + p["fim"] + chr(34) if p.get("fim") else ""}>{e(p["insc"])}</span>'))
+    if p.get("pesos"): fatos.append(("Peso na nota", e(p["pesos"])))
     o = f"site_{i}"
     def cartao(x, dest):
         un = por_un(x)
         amb = f'<a class="b2" href="/{x["a"]}" target="_blank" rel="noopener" data-free>Ver amostra</a>' if x.get("a") else ""
         eco = f'<small class="eco">Você economiza R$ {din(num(x["o"])-num(x["p"]))}</small>' if x.get("o") else ""
-        return f'<article class="of{" d" if dest else ""}"><span class="tg">{e(x["k"])}</span><h3>{e(x["t"])}</h3><p>{e(x["d"])}</p><div class="pr">{f"<s>de R$ {x[chr(111)]}</s>" if x.get("o") else ""}<b>R$ {x["p"]}</b>{eco}{f"<small>{un}</small>" if un else ""}</div><div class="bt"><a class="b1 buy" href="{pagar(x["u"], o)}" target="_blank" rel="noopener" aria-label="Comprar {e(x["t"])}">Comprar</a>{amb}</div></article>'
+        return f'<article class="of{" d" if dest else ""}"><span class="tg">{e(x["k"])}</span><h3>{e(x["t"])}</h3><p>{e(x["d"])}</p><div class="pr">{f"<s>de R$ {x[chr(111)]}</s>" if x.get("o") else ""}<b>R$ {x["p"]}</b>{parc(x["p"])}{eco}{f"<small>{un}</small>" if un else ""}</div><div class="bt"><a class="b1 buy" href="{pagar(x["u"], o)}" target="_blank" rel="noopener" aria-label="Comprar {e(x["t"])}">Comprar</a>{amb}</div></article>'
     ofs = "".join(cartao(x, k == 0) for k, x in enumerate(co))
     avs = "".join(f'<li><span><b>{e(x["t"])}</b><small>{e(x["d"])}</small></span><span class="p">R$ {x["p"]}</span><a class="b2 buy" href="{pagar(x["u"], o)}" target="_blank" rel="noopener" aria-label="Comprar {e(x["t"])}">Comprar</a></li>' for x in av)
     if avs: avs = (f'<details class="avu"{"" if co else " open"}><summary>Comprar avulso, a partir de R$ {din(min(num(x["p"]) for x in av))}</summary><ul>{avs}</ul></details>')
@@ -116,7 +118,7 @@ for c in C:
            ("As questões são de provas antigas?", f"Não. São questões inéditas, escritas {'no padrão ' + ('do ' if bn in ('Instituto AOCP','IDIB','IGEDUC','Cebraspe') else 'da ') + bn if banca else 'sobre o núcleo comum das carreiras policiais'}, com gabarito comentado."),
            ("Posso imprimir?", "Pode. O PDF é liberado para impressão e leva os seus dados, porque é de uso exclusivo do comprador.")]
     if len(co) > 0 and av: faq.append(("Vale mais o pacote ou o avulso?", f"Para testar o seu nível, um avulso resolve. Para treinar até a prova, o pacote sai mais barato que a soma dos itens" + (f": de R$ {top['o']} por R$ {top['p']}." if top.get("o") else ".")))
-    if p.get("turma"): faq.append((f"Tem mentoria para {nome.split(':')[0]}?", "Tem. A mentoria inclui plano para o edital, metas diárias, simulados e acompanhamento direto no WhatsApp até a prova. Chame a gente para saber dos planos."))
+    if p.get("turma"): faq.append((f"Tem mentoria para {nome.split(':')[0]}?", "Tem. A mentoria inclui plano para o edital, metas diárias, simulados e acompanhamento direto no WhatsApp até a prova. Os planos começam em 10x de R$ 96,00 no cartão ou R$ 855 à vista no Pix (3 meses)."))
     fq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faq)
     conta = f'<p class="ct" data-prova="{c["dt"]}">Prova em {br(c["dt"])}</p>' if c.get("dt") else ""
     msg = f"Olá! Vim pela página {nome} do site e quero saber mais."
@@ -125,7 +127,7 @@ for c in C:
 <section id="ofertas" class="fx"><div class="w"><h2>Escolha o seu material</h2><div class="gr">{ofs}</div>{avs}<p class="nt">Pagamento por Pix, cartão ou boleto em ambiente seguro.</p></div></section>
 {f'<section id="amostras"><div class="w"><h2>Veja antes de comprar</h2><p class="sub">Abre na hora, sem cadastro.</p><div class="gam">{ams}</div></div></section>' if am else ''}
 {MENT.replace('{prova}', PROVA.get(banca, 'Quem monta o material é o João Victor, que presta concurso policial até hoje.'))}
-<section><div class="w"><div class="zap"><div><h2>{'Quer alguém cobrando você até a prova?' if p.get('turma') else 'Ficou com dúvida?'}</h2><p>{'Na mentoria você recebe o plano montado para este edital, as metas de cada dia e acompanhamento direto com o João.' if p.get('turma') else 'Fale direto com a gente e tire a dúvida antes de comprar.'}</p></div><a class="b1 esc" href="{wa(msg if not p.get('turma') else f'Olá! Vim pela página {nome} do site e quero saber da mentoria.')}" target="_blank" rel="noopener">{WAI}Falar no WhatsApp</a></div></div></section>
+<section><div class="w"><div class="zap"><div><h2>{'Quer alguém cobrando você até a prova?' if p.get('turma') else 'Ficou com dúvida?'}</h2><p>{'Na mentoria você recebe o plano montado para este edital, as metas de cada dia e acompanhamento direto com o João. Planos a partir de 10x de R$ 96,00.' if p.get('turma') else 'Fale direto com a gente e tire a dúvida antes de comprar.'}</p></div><a class="b1 esc" href="{wa(msg if not p.get('turma') else f'Olá! Vim pela página {nome} do site e quero saber da mentoria.')}" target="_blank" rel="noopener">{WAI}Falar no WhatsApp</a></div></div></section>
 <section><div class="w"><h2>Dúvidas rápidas</h2><div class="fq">{fq}</div></div></section>
 <section><div class="w"><h2>Outros concursos</h2><div class="rels">{outros(i)}</div></div></section>"""
     barra = f'<div class="barra"><span><small>{e(top["t"])}</small><b>R$ {top["p"]}</b></span><a class="b1 buy" href="{pagar(top["u"], o)}" target="_blank" rel="noopener">Comprar</a><a class="zp" href="{wa(msg)}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{WAI}</a></div>'
