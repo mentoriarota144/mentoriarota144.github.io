@@ -15,7 +15,8 @@
   "gmitaitinga": {"slug":"guarda-municipal-itaitinga-ce","h1":"Guarda Municipal de Itaitinga/CE 2027","titulo":"Simulado Guarda Municipal Itaitinga CE 2027 (IDIB)","cargo":"Guarda Municipal","sal":"R$ 2.275,30 (base)","insc":"até 25/01/2027","fim":"2027-01-25","turma":1},
   "amtitaitinga": {"slug":"amt-itaitinga-ce","h1":"Agente de Trânsito de Itaitinga/CE 2027","titulo":"Simulado AMT Itaitinga CE 2027: Agente de Trânsito (IDIB)","cargo":"Agente Municipal de Trânsito","sal":"R$ 3.928,30","insc":"até 25/01/2027","fim":"2027-01-25","turma":1},
   "gcmpar": {"slug":"gcm-parnaiba-pi","h1":"GCM Parnaíba/PI 2027","titulo":"Simulado GCM Parnaíba PI 2027 (IGEDUC)","cargo":"Guarda Civil Municipal","sal":"R$ 5.184,00","insc":"até 01/03/2027","fim":"2027-03-01","turma":1,"extra":["Calendário de leitura da lei seca","gratis/rota-de-leitura-gcm-parnaiba.pdf"]},
-  "pcto": {"slug":"pcto-oficial-investigador","h1":"PCTO Oficial Investigador 2027","titulo":"Simulado PCTO Oficial Investigador 2027 (Cebraspe)","cargo":"Oficial Investigador da Polícia Civil do Tocantins","sal":"R$ 7.917,97","insc":"de 11/01 a 01/02/2027","fim":"2027-02-01","turma":1}
+  "pcto": {"slug":"pcto-oficial-investigador","h1":"PCTO Oficial Investigador 2027","titulo":"Simulado PCTO Oficial Investigador 2027 (Cebraspe)","cargo":"Oficial Investigador da Polícia Civil do Tocantins","sal":"R$ 7.917,97","insc":"de 11/01 a 01/02/2027","fim":"2027-02-01","turma":1},
+  "pefoceaux": {"slug": "pefoce-auxiliar-de-pericia-ce", "h1": "PEFOCE Auxiliar de Perícia", "titulo": "Simulado PEFOCE Auxiliar de Perícia (Ceará)", "cargo": "Auxiliar de Perícia", "turma": 1, "sembanca": "pelo programa do último edital do cargo"}
  },
  "calendario": [
   ["2027-01-10","PMMG: Oficial (CFO 2027)","CRS/PMMG","90","R$ 7.912,17 (cadete) a R$ 12.170,61","encerradas",null],

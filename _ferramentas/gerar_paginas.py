@@ -91,7 +91,7 @@ for c in C:
     tem = lambda r: any(re.search(r, x["t"] + " " + x.get("d", ""), re.I) for x in its)
     partes = ["simulados inéditos"] + (["resumão"] if tem("resum") else []) + (["revisão de véspera"] if tem("véspera") else [])
     lista = partes[0] if len(partes) == 1 else ", ".join(partes[:-1]) + " e " + partes[-1]
-    lead = f"{lista[0].upper()+lista[1:]} " + (f"no padrão {'da ' if banca!='IDIB' else 'do '}{bn}" if banca else "com o que é comum às carreiras policiais") + ", com gabarito comentado." + (" Abra a amostra grátis antes de decidir." if am else "")
+    lead = f"{lista[0].upper()+lista[1:]} " + (f"no padrão {'da ' if banca!='IDIB' else 'do '}{bn}" if banca else p.get("sembanca", "com o que é comum às carreiras policiais")) + ", com gabarito comentado." + (" Abra a amostra grátis antes de decidir." if am else "")
     lead = lead.replace("da Instituto", "do Instituto").replace("da IGEDUC", "do IGEDUC").replace("da Cebraspe", "do Cebraspe")
     desc = f"{lista[0].upper()+lista[1:]} para {p['h1'].replace(' 2027','')}" + (f", padrão {bn}" if banca else "") + f". A partir de R$ {din(mn)}" + (f". Prova em {br(c['dt'])}." if c.get("dt") else ".") + (" Amostra grátis em PDF." if am else "")
     fatos = [("Cargo", e(p["cargo"]))]
@@ -139,7 +139,7 @@ for c in C:
 # indice
 ativos = sorted(C, key=lambda c: (dias(c.get("dt")) if c.get("dt") else 9999))
 cards = lambda L: "".join(f'<a class="rel" href="{url(o["id"])}"><img src="/{o["lg"]}" alt="" width="40" height="40" loading="lazy"><span><b>{e(P[o["id"]]["h1"])}</b><small>{e(o["b"].strip() or "Pré-edital")}{" · prova " + br(o["dt"]) if o.get("dt") else ""} · a partir de R$ {din(min(num(x["p"]) for x in o["items"]))}</small></span></a>' for o in L)
-grupos = [(g, (lambda c, g=g: c["g"] == g or (g == "Polícia Civil" and c["id"] == "alfa"))) for g in ("Guarda Municipal", "Polícia Militar", "Polícia Civil", "Polícia Penal", "Bombeiro Militar", "Agente de Trânsito")] + [("Antes do edital", lambda c: c["id"] == "nd27")]
+grupos = [(g, (lambda c, g=g: c["g"] == g or (g == "Polícia Civil" and c["id"] == "alfa"))) for g in ("Guarda Municipal", "Polícia Militar", "Polícia Civil", "Polícia Penal", "Bombeiro Militar", "Agente de Trânsito", "Perícia")] + [("Antes do edital", lambda c: c["id"] == "nd27")]
 grupos = [(t, f) for t, f in grupos if any(f(c) for c in C)]
 gmf = '<a class="rel" href="/concursos/gmf-guarda-municipal-fortaleza/"><img src="/img/gmf.webp" alt="" width="40" height="40" loading="lazy"><span><b>GMF: Guarda Municipal de Fortaleza</b><small>Previsto para 2027 · raio-X grátis</small></span></a>'
 corpo = '<section class="hero"><div class="w"><div><h1>Qual é o <em>seu concurso?</em></h1><p class="ld">Simulados inéditos no padrão da banca, resumões e revisões de véspera. Toque no seu concurso para ver preço, amostra grátis e data da prova.</p></div></div></section>' + "".join(f'<section><div class="w"><h2>{t}</h2><div class="rels">{cards([c for c in ativos if f(c)])}{gmf if t.startswith("Antes") else ""}</div></div></section>' for t, f in grupos)
